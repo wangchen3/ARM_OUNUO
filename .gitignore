@@ -1,0 +1,28 @@
+# ===== 构建产物(CubeIDE自动生成,勿入库) =====
+Debug/
+Release/
+*.o
+*.d
+*.cyclo
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.armbin
+
+# ===== IDE本地/调试配置 =====
+.settings/
+*.launch
+*.cfg
+
+# ===== AI工具本地会话/计划/记忆 =====
+.claude/
+.zcode/
+
+# ===== Python缓存 =====
+__pycache__/
+
+# ===== Office临时锁文件 =====
+~$*
